@@ -6,9 +6,6 @@ using System.Threading.Tasks;
 
 namespace FellowTravelers.Core.Entities
 {
-    /// <summary>
-    ///  Класс пользователя ToDo
-    /// </summary>
      public class ToDoUser
     {
         public long TelegramUserId { get; set; }

@@ -6,6 +6,12 @@ using System.Threading.Tasks;
 
 namespace FellowTravelers.Core.Entities
 {
+    public enum ToDoItemState
+    {
+        Active,
+        Completed
+    }
+
     public class ToDoItem
     {
         public Guid Id { get; init; }
@@ -15,7 +21,7 @@ namespace FellowTravelers.Core.Entities
         public DateTime CreatedAt { get; init; }
         public ToDoItemState State { get; set; }
         public DateTime? StateChangedAt { get; set; }
-        public DateTime Deadline { get; set; }
+        public DateTime Deadline { get; set; } //PlannedDateTime
         public Guid? ListId { get; set; }
         public ToDoList? List { get; init; }
     }
