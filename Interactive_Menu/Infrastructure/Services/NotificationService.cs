@@ -1,7 +1,8 @@
 ﻿using FellowTravelers.Core.DataAccess.Models;
 using FellowTravelers.Core.Entities;
 using FellowTravelers.Core.Services;
-using FellowTravelers.Infrastructure.DataAccess;
+using FellowTravelers.Infrastructure.DataAccess.DataContext;
+using FellowTravelers.Infrastructure.DataAccess.Mappings;
 using LinqToDB;
 using System;
 using System.Collections.Generic;
@@ -13,9 +14,9 @@ namespace FellowTravelers.Infrastructure.Services
 {
     public class NotificationService : INotificationService
     {
-        private readonly IDataContextFactory<ToDoDataContext> _factory;
+        private readonly IDataContextFactory<TripDataContext> _factory;
 
-        public NotificationService(IDataContextFactory<ToDoDataContext> factory)
+        public NotificationService(IDataContextFactory<TripDataContext> factory)
         {
             _factory = factory;
         }
